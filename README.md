@@ -86,28 +86,6 @@ I'm detail-oriented and always focused on delivering my best work. I'm communica
 
 ### 📌 Featured Projects
 
-<p align="center">
-  <a href="https://github.com/ingridfs/podcastr">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=ingridfs&repo=podcastr&hide_border=true" alt="podcastr"/>
-  </a>
-  <a href="https://github.com/ingridfs/proffy-web">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=ingridfs&repo=proffy-web&hide_border=true" alt="proffy-web"/>
-  </a>
-</p>
-<p align="center">
-  <a href="https://github.com/ingridfs/ecoleta-web">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=ingridfs&repo=ecoleta-web&hide_border=true" alt="ecoleta-web"/>
-  </a>
-  <a href="https://github.com/ingridfs/ecoleta-mobile">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=ingridfs&repo=ecoleta-mobile&hide_border=true" alt="ecoleta-mobile"/>
-  </a>
-</p>
-<p align="center">
-  <a href="https://github.com/ingridfs/react-shopping-cart">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=ingridfs&repo=react-shopping-cart&hide_border=true" alt="react-shopping-cart"/>
-  </a>
-</p>
-
 - **[podcastr](https://github.com/ingridfs/podcastr)** — App to listen to podcasts, built with Next.js
 - **[proffy-web](https://github.com/ingridfs/proffy-web)** — Web platform built with ReactJS
 - **[ecoleta-web](https://github.com/ingridfs/ecoleta-web)** / **[ecoleta-mobile](https://github.com/ingridfs/ecoleta-mobile)** — Web and React Native apps built during Next Level Week
@@ -122,15 +100,6 @@ FATEC Faculdade de Tecnologia de Bragança Paulista — Tecnólogo
 ### 🌱 Community
 
 Mentor, Cloud Girls community (2020)
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ingridfs&show_icons=true&theme=default&hide_border=true" alt="Ingrid's GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ingridfs&layout=compact&hide_border=true" alt="Top Languages"/>
-</p>
 
 ---
 
